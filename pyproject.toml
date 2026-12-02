@@ -1,0 +1,16 @@
+[project]
+name = "adventofcode"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Pieter Kitslaar", email = "kitslaar@gmail.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "jinja2>=3.1.6",
+    "networkx>=3.7",
+    "pytest>=9.2.0",
+]
+
+
